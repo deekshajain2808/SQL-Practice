@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T09:48:28.671Z",
+  "updatedAt": "2026-12-23T09:48:36.252Z",
   "problems": [
+    {
+      "frontendId": "181",
+      "title": "Employees Earning More Than Their Managers",
+      "slug": "employees-earning-more-than-their-managers",
+      "problemName": "0181-employees-earning-more-than-their-managers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/",
+      "folderPath": "sql leetcode/0181-employees-earning-more-than-their-managers/",
+      "readmePath": "sql leetcode/0181-employees-earning-more-than-their-managers/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0181-employees-earning-more-than-their-managers.sql",
+          "path": "sql leetcode/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
+          "sha": "bd2cbf8f2a4aa386a4dce29cd4d6ee2fdcacc9ac",
+          "lastSyncedAt": "2026-12-23T09:48:36.252Z"
+        }
+      ]
+    },
     {
       "frontendId": "182",
       "title": "Duplicate Emails",
