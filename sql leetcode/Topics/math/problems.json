@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-23T09:49:04.712Z",
+  "problems": [
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "sql leetcode/0007-reverse-integer/",
+      "readmePath": "sql leetcode/0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0007-reverse-integer.cpp",
+          "path": "sql leetcode/0007-reverse-integer/0007-reverse-integer.cpp",
+          "sha": "60d376b205d83f665e92802130eddda482d8e15d",
+          "lastSyncedAt": "2026-12-23T09:49:04.712Z"
+        }
+      ]
+    }
+  ]
+}
