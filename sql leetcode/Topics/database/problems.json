@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T09:48:19.243Z",
+  "updatedAt": "2026-12-23T09:48:28.671Z",
   "problems": [
+    {
+      "frontendId": "182",
+      "title": "Duplicate Emails",
+      "slug": "duplicate-emails",
+      "problemName": "0182-duplicate-emails",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/duplicate-emails/",
+      "folderPath": "sql leetcode/0182-duplicate-emails/",
+      "readmePath": "sql leetcode/0182-duplicate-emails/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0182-duplicate-emails.sql",
+          "path": "sql leetcode/0182-duplicate-emails/0182-duplicate-emails.sql",
+          "sha": "f3cdd2015db04eb21ee6b888a442b8014ce35f92",
+          "lastSyncedAt": "2026-12-23T09:48:28.671Z"
+        }
+      ]
+    },
     {
       "frontendId": "183",
       "title": "Customers Who Never Order",
