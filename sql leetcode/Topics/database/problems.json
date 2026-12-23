@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "database",
+    "name": "Database",
+    "tagId": "61043"
+  },
+  "updatedAt": "2026-12-23T09:48:00.133Z",
+  "problems": [
+    {
+      "frontendId": "184",
+      "title": "Department Highest Salary",
+      "slug": "department-highest-salary",
+      "problemName": "0184-department-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/department-highest-salary/",
+      "folderPath": "sql leetcode/0184-department-highest-salary/",
+      "readmePath": "sql leetcode/0184-department-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0184-department-highest-salary.sql",
+          "path": "sql leetcode/0184-department-highest-salary/0184-department-highest-salary.sql",
+          "sha": "8b007865f84dd2406a518629ba842c18247912bf",
+          "lastSyncedAt": "2026-12-23T09:48:00.133Z"
+        }
+      ]
+    }
+  ]
+}
