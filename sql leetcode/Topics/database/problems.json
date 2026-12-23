@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T09:48:36.252Z",
+  "updatedAt": "2026-12-23T09:48:45.203Z",
   "problems": [
+    {
+      "frontendId": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "problemName": "0176-second-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+      "folderPath": "sql leetcode/0176-second-highest-salary/",
+      "readmePath": "sql leetcode/0176-second-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0176-second-highest-salary.sql",
+          "path": "sql leetcode/0176-second-highest-salary/0176-second-highest-salary.sql",
+          "sha": "8ab417b1d245279bc535dbbfdccacf23a2880d9c",
+          "lastSyncedAt": "2026-12-23T09:48:45.203Z"
+        }
+      ]
+    },
     {
       "frontendId": "181",
       "title": "Employees Earning More Than Their Managers",
