@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 13 | 5 | 7 | 1 |
+| 14 | 6 | 7 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 7 days | 12 |
+| 3 days | 7 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,21 +27,22 @@ Contains topicwise list of solved problems.
 | 2026-10-22 | 1 |
 | 2026-12-22 | 2 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 6 | 46% |
-| String | 3 | 23% |
-| Array | 2 | 15% |
-| Hash Table | 2 | 15% |
-| Math | 2 | 15% |
-| Binary Search | 1 | 8% |
-| Divide and Conquer | 1 | 8% |
-| Dynamic Programming | 1 | 8% |
-| Linked List | 1 | 8% |
-| Manacher | 1 | 8% |
+| Database | 7 | 50% |
+| String | 3 | 21% |
+| Array | 2 | 14% |
+| Hash Table | 2 | 14% |
+| Math | 2 | 14% |
+| Binary Search | 1 | 7% |
+| Divide and Conquer | 1 | 7% |
+| Dynamic Programming | 1 | 7% |
+| Linked List | 1 | 7% |
+| Manacher | 1 | 7% |
 
 ## Topics
 
@@ -49,7 +50,7 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 2 |
 | [Binary Search](Topics/binary-search/) | 1 |
-| [Database](Topics/database/) | 6 |
+| [Database](Topics/database/) | 7 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
