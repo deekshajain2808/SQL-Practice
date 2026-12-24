@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-23T09:48:55.085Z",
+  "updatedAt": "2026-12-24T16:47:57.833Z",
   "problems": [
     {
       "frontendId": "175",
@@ -124,6 +124,26 @@
           "path": "sql leetcode/0184-department-highest-salary/0184-department-highest-salary.sql",
           "sha": "8b007865f84dd2406a518629ba842c18247912bf",
           "lastSyncedAt": "2026-12-23T09:48:00.133Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1757",
+      "title": "Recyclable and Low Fat Products",
+      "slug": "recyclable-and-low-fat-products",
+      "problemName": "1757-recyclable-and-low-fat-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+      "folderPath": "sql leetcode/1757-recyclable-and-low-fat-products/",
+      "readmePath": "sql leetcode/1757-recyclable-and-low-fat-products/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1757-recyclable-and-low-fat-products.sql",
+          "path": "sql leetcode/1757-recyclable-and-low-fat-products/1757-recyclable-and-low-fat-products.sql",
+          "sha": "d70086b07e9e3e78a3f8f5618d7df02e25bdcc73",
+          "lastSyncedAt": "2026-12-24T16:47:57.833Z"
         }
       ]
     }
