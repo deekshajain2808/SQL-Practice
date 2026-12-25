@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "database",
+    "name": "Database",
+    "tagId": "61043"
+  },
+  "updatedAt": "2026-12-25T17:16:19.263Z",
+  "problems": [
+    {
+      "frontendId": "1667",
+      "title": "Fix Names in a Table",
+      "slug": "fix-names-in-a-table",
+      "problemName": "1667-fix-names-in-a-table",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fix-names-in-a-table/",
+      "folderPath": "sql leetcode/1667-fix-names-in-a-table/",
+      "readmePath": "sql leetcode/1667-fix-names-in-a-table/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1667-fix-names-in-a-table.sql",
+          "path": "sql leetcode/1667-fix-names-in-a-table/1667-fix-names-in-a-table.sql",
+          "sha": "778ac5f3e9959545c65ce761e9b047aeb7cdac4a",
+          "lastSyncedAt": "2026-12-25T17:16:19.263Z"
+        }
+      ]
+    }
+  ]
+}
