@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 6 | 7 | 1 |
+| 15 | 7 | 7 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 7 days | 13 |
+| 4 days | 7 days | 14 |
 
 | Date | Problems |
 | --- | ---: |
@@ -28,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 2 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Database | 7 | 50% |
-| String | 3 | 21% |
-| Array | 2 | 14% |
-| Hash Table | 2 | 14% |
-| Math | 2 | 14% |
+| Database | 8 | 53% |
+| String | 3 | 20% |
+| Array | 2 | 13% |
+| Hash Table | 2 | 13% |
+| Math | 2 | 13% |
 | Binary Search | 1 | 7% |
 | Divide and Conquer | 1 | 7% |
 | Dynamic Programming | 1 | 7% |
@@ -48,17 +49,5 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 2 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Database](Topics/database/) | 7 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
-| [Hash Table](Topics/hash-table/) | 2 |
-| [Linked List](Topics/linked-list/) | 1 |
-| [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 2 |
-| [Recursion](Topics/recursion/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 1 |
-| [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [Database](Topics/database/) | 1 |
 <!---LeetHub Summary End-->
